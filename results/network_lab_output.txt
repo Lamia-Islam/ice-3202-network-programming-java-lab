@@ -1,0 +1,26 @@
+
+== 1. InetAddress and URL parsing ==
+localhost -> 127.0.0.1, loopback: true
+protocol=https host=example.com port=8443 path=/path/page.html query=id=7&lang=en ref=top
+URL-encoded 'a b&c=d': a+b%26c%3Dd
+
+== 2. TCP: multi-threaded echo server with 3 concurrent clients ==
+reply: CLIENT 1 SAYS HELLO
+reply: CLIENT 2 SAYS HELLO
+reply: CLIENT 3 SAYS HELLO
+
+== 3. UDP datagram round trip ==
+UDP reply: ack:ping
+
+== 4. File transfer over a socket with SHA-256 check ==
+sent 200000 bytes, received 200000 bytes, hashes match: true
+
+== 5. HTTP server and client ==
+GET /hello?Lamia -> 200 Hello Lamia (Content-Type text/plain)
+POST /echo 'network' -> 200 krowten
+GET /missing -> 404
+
+== 6. Port scan of this machine's own loopback (3 test ports) ==
+port (echo server) open
+port 58719 closed
+port 1 closed
